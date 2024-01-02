@@ -1,12 +1,9 @@
 program BumoProject;
 i:boolean := true;
 a:integer[100] := {"asdf"};
-const x:integer := 2+3*5; 
-function testx( x:integer ):integer
-begin
-l:integer:=2;
-x:integer:=2;
-end;
+const x:integer := 2+3*5;
+e:boolean; 
+
 begin
   a[1] := 5;
   //if(3<4+2) then {x := 12;}
