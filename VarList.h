@@ -8,7 +8,8 @@ struct Var {
     string type;
     string name;
     bool constant;
-    string value;  
+    string scope;
+    
 };
 
 class VarList {
