@@ -112,6 +112,8 @@
 typedef union YYSTYPE
 #line 23 "bumo.y"
 {
+#line 23 "bumo.y"
+
     char* str;
     int intval;
     float ftval;
