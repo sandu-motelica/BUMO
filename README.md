@@ -142,5 +142,5 @@ end.
 ---
 
 ### Contributions
-This project demonstrates compiler design principles, including grammar parsing, semantic analysis, and AST evaluation. It was developed as an educational project for a Formal Langauges, Automata and Compilers course.
+This project demonstrates compiler design principles, including grammar parsing, semantic analysis, and AST evaluation. It was developed as an educational project for a Formal Languages, Automata and Compilers course.
 
